@@ -57,7 +57,7 @@ createCollectable("diamond", 200, 170, 0.5, 0.7);
   
   createCannon("right", 400, 1300);
   createCannon("top", 1370, 350);
-
+createCannon("Bottom", 500, 240);
 
     
     
